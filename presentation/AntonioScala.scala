@@ -8,9 +8,9 @@ def αρετη(num:Int): Int =
       αρετη(num-1)+αρετη(num-2)
 end αρετη
 
-def funct1():Unit = {for {fib <- 1 until 6} do {println("\tFibonacci number " + fib + ": " + αρετη(fib))}}
+def funct1() = for fib <- 1 until 6 do println("\tFibonacci number " + fib + ": " + αρετη(fib))
 
-def funct2():Unit
+def funct2()
 =
 {
 for
